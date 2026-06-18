@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dino Valley — 3D Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="canvas"></canvas>
+
+      <div id="loading-screen">
+        <div class="loader-content">
+          <div class="dino-loader">🦕</div>
+          <h1>Dino Valley</h1>
+          <p>Erkunde die Welt und entdecke mein Portfolio …</p>
+          <div class="loader-bar"><div class="loader-fill"></div></div>
+        </div>
+      </div>
+
+      <div id="hud" class="hidden">
+        <div id="hud-top">
+          <div class="hud-brand">
+            <span class="brand-icon">🦕</span>
+            <span class="brand-text">Dino Valley</span>
+          </div>
+          <div id="compass">
+            <span id="compass-dir">N</span>
+          </div>
+        </div>
+
+        <div id="controls-hint">
+          <kbd>W A S D</kbd> bewegen · <kbd>E</kbd> interagieren · <kbd>Shift</kbd> sprinten · <kbd>Maus</kbd> Kamera
+        </div>
+
+        <div id="poi-indicator" class="hidden">
+          <div class="poi-glow"></div>
+          <span id="poi-name"></span>
+          <span id="poi-hint">Drücke <kbd>E</kbd></span>
+        </div>
+
+        <div id="minimap">
+          <canvas id="minimap-canvas" width="160" height="160"></canvas>
+        </div>
+      </div>
+
+      <div id="panel-overlay" class="hidden">
+        <div id="panel">
+          <button id="panel-close" aria-label="Schließen">✕</button>
+          <div id="panel-icon"></div>
+          <h2 id="panel-title"></h2>
+          <div id="panel-content"></div>
+        </div>
+      </div>
+
+      <div id="dialog-box" class="hidden">
+        <div class="dialog-avatar" id="dialog-avatar">🦖</div>
+        <div class="dialog-body">
+          <span class="dialog-name" id="dialog-name"></span>
+          <p class="dialog-text" id="dialog-text"></p>
+          <div class="dialog-options" id="dialog-options"></div>
+        </div>
+      </div>
+
+      <div id="start-screen" class="hidden">
+        <div class="start-content">
+          <h1>🦕 Dino Valley</h1>
+          <p class="start-subtitle">Ein interaktives 3D-Portfolio</p>
+          <p class="start-desc">
+            Erkunde einen prähistorischen Wald, sprich mit anderen Dinos und entdecke
+            meine Arbeit an besonderen Orten — von der Höhle der Projekte bis zum
+            Kristallsee der Skills.
+          </p>
+          <button id="start-btn">Abenteuer starten</button>
+          <div class="start-legend">
+            <div class="legend-item"><span class="dot dot-cave"></span> Höhle — Projekte</div>
+            <div class="legend-item"><span class="dot dot-fire"></span> Lagerfeuer — Über mich</div>
+            <div class="legend-item"><span class="dot dot-river"></span> Brücke — Skills</div>
+            <div class="legend-item"><span class="dot dot-crystal"></span> Kristalle — Erfahrung</div>
+            <div class="legend-item"><span class="dot dot-nest"></span> Nest — Kontakt</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
